@@ -17,11 +17,15 @@ jobs:
         run: |
           git config --global --add safe.directory '*'
 
-      - name: Ensure borealis submodule is present
+      - name: Ensure submodules are present
         run: |
           if [ ! -f lib/borealis/library/borealis.mk ]; then
             rm -rf lib/borealis
             git clone --recursive https://github.com/HamletDuFromage/borealis.git lib/borealis
+          fi
+          if [ ! -f TegraExplorer/Makefile ]; then
+            rm -rf TegraExplorer
+            git clone --recursive https://github.com/HamletDuFromage/TegraExplorer.git TegraExplorer
           fi
 
       - name: Install dependencies
