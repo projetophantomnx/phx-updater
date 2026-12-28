@@ -1,0 +1,9 @@
+{
+  "cfws": {
+    "PHX Pack (Atmosphere)": "https://github.com/projetophantomnx/phnx/releases/latest/download/phx-pack.zip"
+  },
+  "firmwares": {},
+  "phantom_store": {
+    "Phantom Store": "https://phantombr.xyz/download"
+  }
+}

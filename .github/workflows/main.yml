@@ -1,0 +1,33 @@
+name: Build PHX Updater
+
+on:
+  push:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: devkitpro/devkita64
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          submodules: recursive
+
+      - name: Configure git safe directories
+        run: |
+          git config --global --add safe.directory '*'
+
+      - name: Install dependencies
+        run: |
+          apt-get update -y
+          apt-get install -y build-essential
+
+      - name: Build phx-updater
+        run: |
+          make -C aiosu-forwarder -f Makefile
+          make -j$(nproc)
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: phx-updater
+          path: phx-updater.nro
