@@ -26,11 +26,8 @@ int main(int argc, char* argv[])
     }
 
     // Apply Phantom Store custom dark & electric blue theme
-    brls::ThemeValues* theme = brls::Application::getThemeValues();
+    brls::ThemeValues* theme = const_cast<brls::ThemeValues*>(brls::Application::getThemeValues());
     if (theme) {
-        theme->backgroundColor[0] = nvgRGB(13, 17, 28);
-        theme->backgroundColor[1] = nvgRGB(18, 24, 38);
-        theme->backgroundColor[2] = nvgRGB(13, 17, 28);
         theme->sidebarColor = nvgRGB(18, 24, 40);
         theme->dialogColor = nvgRGB(18, 24, 40);
 
@@ -46,7 +43,6 @@ int main(int argc, char* argv[])
         theme->spinnerBarColor = nvgRGB(0, 174, 255);
         theme->buttonPrimaryEnabledBackgroundColor = nvgRGB(0, 140, 255);
         theme->buttonBorderedBorderColor = nvgRGB(0, 174, 255);
-        theme->buttonRegularBorderColor = nvgRGB(0, 174, 255);
     }
 
     nlohmann::ordered_json languageFile = fs::parseJsonFile(LANGUAGE_JSON);
