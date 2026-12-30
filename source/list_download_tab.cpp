@@ -156,6 +156,9 @@ void ListDownloadTab::setDescription(contentType type)
         case contentType::phantom_store:
             description->setText("menus/main/phantom_store_text"_i18n);
             break;
+        case contentType::ports:
+            description->setText("menus/main/ports_text"_i18n);
+            break;
         default:
             break;
     }

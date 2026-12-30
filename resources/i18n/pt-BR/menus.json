@@ -133,6 +133,8 @@
     "download_cheats": "Baixar códigos de trapaça",
     "phantom_store": "Phantom Store",
     "phantom_store_text": "\u25c6 Baixe e instale a loja privada Phantom Store diretamente no seu cartão SD.",
+    "ports": "Ports",
+    "ports_text": "\u25c6 Baixe e instale ports de jogos diretamente no seu cartão SD.",
     "tools": "Ferramentas",
     "launch_warning": "Por favor, preste atenção nos seguintes pontos antes de usar o aplicativo:\n\n\u25c6 Leia sobre como atualizar manualmente seu Switch primeiro. Isso ajudará você a entender melhor o aplicativo e voc^e saberá o que fazer caso algo dê errado.\n\u25c6 Para evitar qualquer risco de corrupção de dados, é FORTEMENTE desencorajado usar este aplicativo em um cartão SD formatado como exFAT.\n\n\u25c6 As informações mais recentes sobre recursos que foram introduzidos e/ou alterados estão disponíveis no menu Ferramentas→Histórico de alterações.\n\nEsta tela não será exibida novamente.",
     "footer_text": "v{} | {:.1f}GB disponíveis",

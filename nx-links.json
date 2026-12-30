@@ -5,5 +5,8 @@
   "firmwares": {},
   "phantom_store": {
     "Phantom Store": "https://phantombr.xyz/download"
+  },
+  "ports": {
+    "DevilutionX (Diablo)": "https://github.com/diasurgical/devilutionX/releases/latest/download/devilutionx-switch.zip"
   }
 }

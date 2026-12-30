@@ -66,6 +66,9 @@ namespace util {
             case contentType::phantom_store:
                 status_code = download::downloadFile(url, PHANTOM_STORE_FILENAME, OFF);
                 break;
+            case contentType::ports:
+                status_code = download::downloadFile(url, PORTS_FILENAME, OFF);
+                break;
             default:
                 break;
         }
@@ -150,6 +153,9 @@ namespace util {
             case contentType::phantom_store:
                 filename = PHANTOM_STORE_FILENAME;
                 break;
+            case contentType::ports:
+                filename = PORTS_FILENAME;
+                break;
             default:
                 return;
         }
@@ -199,6 +205,10 @@ namespace util {
             }
             case contentType::phantom_store: {
                 extract::extract(PHANTOM_STORE_FILENAME, ROOT_PATH);
+                break;
+            }
+            case contentType::ports: {
+                extract::extract(PORTS_FILENAME, ROOT_PATH);
                 break;
             }
             default:

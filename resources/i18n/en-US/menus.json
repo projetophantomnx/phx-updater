@@ -134,6 +134,8 @@
     "download_cheats": "Download cheats",
     "phantom_store": "Phantom Store",
     "phantom_store_text": "\u25c6 Download and install the private Phantom Store directly to your SD card.",
+    "ports": "Ports",
+    "ports_text": "\u25c6 Download and install game ports directly to your SD card.",
     "tools": "Tools",
     "launch_warning": "Please pay attention to the following points before using the app:\n\n\u25c6 Read up on how to manually update your Switch first. This will help you understand the app better and you'll know what to do in case something goes wrong.\n\u25c6 In order to avoid any risk of data corruption, using this app on an exFAT SD card is STRONGLY discouraged.\n\n\u25c6 The latest information about features that have been introduced and/or changed is available in the  Tools→Changelog menu.\n\nThis screen won't show again.",
     "footer_text": "v{} | {:.1f}GB available",

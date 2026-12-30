@@ -24,6 +24,7 @@ constexpr const char NXLINKS_URL[] = "https://raw.githubusercontent.com/projetop
 constexpr const char CUSTOM_FILENAME[] = "/config/phx-updater/custom.zip";
 constexpr const char PHANTOM_STORE_URL[] = "https://phantombr.xyz/download";
 constexpr const char PHANTOM_STORE_FILENAME[] = "/config/phx-updater/phantom_store.zip";
+constexpr const char PORTS_FILENAME[] = "/config/phx-updater/ports.zip";
 constexpr const char HEKATE_IPL_PATH[] = "/bootloader/hekate_ipl.ini";
 
 constexpr const char FIRMWARE_URL[] = "https://raw.githubusercontent.com/HamletDuFromage/nx-links/master/firmwares.json";
@@ -122,9 +123,10 @@ enum class contentType
     payloads,
     hekate_ipl,
     phantom_store,
+    ports,
 };
 
-constexpr std::string_view contentTypeNames[9]{"custom", "cheats", "firmwares", "app", "bootloaders", "cfws", "payloads", "hekate_ipl", "phantom_store"};
+constexpr std::string_view contentTypeNames[10]{"custom", "cheats", "firmwares", "app", "bootloaders", "cfws", "payloads", "hekate_ipl", "phantom_store", "ports"};
 
 enum class CFW
 {
