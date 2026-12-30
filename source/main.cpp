@@ -26,8 +26,12 @@ int main(int argc, char* argv[])
     }
 
     // Apply Phantom Store custom dark & electric blue theme
-    brls::ThemeValues* theme = const_cast<brls::ThemeValues*>(brls::Application::getThemeValues());
+    brls::Theme* theme = brls::Application::getTheme();
     if (theme) {
+        theme->backgroundColor[0] = 13.0f / 255.0f;
+        theme->backgroundColor[1] = 17.0f / 255.0f;
+        theme->backgroundColor[2] = 28.0f / 255.0f;
+        theme->backgroundColorRGB = nvgRGB(13, 17, 28);
         theme->sidebarColor = nvgRGB(18, 24, 40);
         theme->dialogColor = nvgRGB(18, 24, 40);
 
