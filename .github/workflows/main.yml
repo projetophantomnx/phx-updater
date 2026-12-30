@@ -31,14 +31,22 @@ jobs:
       - name: Install dependencies
         run: |
           apt-get update -y
-          apt-get install -y build-essential
+          apt-get install -y build-essential zip
 
       - name: Build phx-updater
         run: |
           make -C aiosu-forwarder -f Makefile
           make -j$(nproc)
 
+      - name: Package phx-updater.zip
+        run: |
+          mkdir -p release_pkg/switch/phx-updater
+          cp phx-updater.nro release_pkg/switch/phx-updater/phx-updater.nro
+          cd release_pkg && zip -r ../phx-updater.zip switch/
+
       - uses: actions/upload-artifact@v4
         with:
-          name: phx-updater
-          path: phx-updater.nro
+          name: phx-updater-files
+          path: |
+            phx-updater.nro
+            phx-updater.zip
