@@ -13,13 +13,13 @@ constexpr const char RCM_PAYLOAD_PATH[] = "romfs:/aio_rcm.bin";
 constexpr const char MARIKO_PAYLOAD_PATH[] = "/payload.bin";
 constexpr const char MARIKO_PAYLOAD_PATH_TEMP[] = "/payload.bin.aio";
 
-constexpr const char CHANGELOG_URL[] = "https://github.com/projetophantomnx/phnx/releases";
+constexpr const char CHANGELOG_URL[] = "https://github.com/projetophantomnx/phx-updater/releases";
 
-constexpr const char APP_URL[] = "https://github.com/projetophantomnx/phnx/releases/latest/download/phx-updater.zip";
-constexpr const char TAGS_INFO[] = "https://api.github.com/repos/projetophantomnx/phnx/releases/latest";
+constexpr const char APP_URL[] = "https://github.com/projetophantomnx/phx-updater/releases/latest/download/phx-updater.zip";
+constexpr const char TAGS_INFO[] = "https://api.github.com/repos/projetophantomnx/phx-updater/releases/latest";
 constexpr const char APP_FILENAME[] = "/config/phx-updater/app.zip";
 
-constexpr const char NXLINKS_URL[] = "https://raw.githubusercontent.com/projetophantomnx/phnx/main/nx-links.json";
+constexpr const char NXLINKS_URL[] = "https://raw.githubusercontent.com/projetophantomnx/phx-updater/main/nx-links.json";
 
 constexpr const char CUSTOM_FILENAME[] = "/config/phx-updater/custom.zip";
 constexpr const char PHANTOM_STORE_URL[] = "https://phantombr.xyz/download";
