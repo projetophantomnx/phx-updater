@@ -38,7 +38,7 @@ MainFrame::MainFrame() : TabFrame()
     bool erista = util::isErista();
 
     if (!util::getBoolValue(hideStatus, "about"))
-        this->addTab("menus/main/about"_i18n, new AboutTab());
+        this->addTab("menus/main/about"_i18n, new AboutTab(tag));
 
     if (!util::getBoolValue(hideStatus, "atmosphere"))
         this->addTab("menus/main/update_ams"_i18n, new AmsTab_Regular(nxlinks, erista));

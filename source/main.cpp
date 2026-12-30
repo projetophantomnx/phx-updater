@@ -25,6 +25,30 @@ int main(int argc, char* argv[])
         return EXIT_FAILURE;
     }
 
+    // Apply Phantom Store custom dark & electric blue theme
+    brls::ThemeValues* theme = brls::Application::getThemeValues();
+    if (theme) {
+        theme->backgroundColor[0] = nvgRGB(13, 17, 28);
+        theme->backgroundColor[1] = nvgRGB(18, 24, 38);
+        theme->backgroundColor[2] = nvgRGB(13, 17, 28);
+        theme->sidebarColor = nvgRGB(18, 24, 40);
+        theme->dialogColor = nvgRGB(18, 24, 40);
+
+        theme->highlightColor1 = nvgRGB(0, 174, 255);
+        theme->highlightColor2 = nvgRGB(37, 99, 235);
+        theme->highlightBackgroundColor = nvgRGB(22, 34, 58);
+        theme->activeTabColor = nvgRGB(0, 174, 255);
+        theme->headerRectangleColor = nvgRGB(0, 174, 255);
+        theme->separatorColor = nvgRGB(30, 64, 120);
+        theme->sidebarSeparatorColor = nvgRGB(30, 64, 120);
+        theme->listItemSeparatorColor = nvgRGB(30, 64, 120);
+        theme->listItemValueColor = nvgRGB(0, 174, 255);
+        theme->spinnerBarColor = nvgRGB(0, 174, 255);
+        theme->buttonPrimaryEnabledBackgroundColor = nvgRGB(0, 140, 255);
+        theme->buttonBorderedBorderColor = nvgRGB(0, 174, 255);
+        theme->buttonRegularBorderColor = nvgRGB(0, 174, 255);
+    }
+
     nlohmann::ordered_json languageFile = fs::parseJsonFile(LANGUAGE_JSON);
     if (languageFile.find("language") != languageFile.end())
         i18n::loadTranslations(languageFile["language"]);
