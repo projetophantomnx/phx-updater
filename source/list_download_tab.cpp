@@ -240,7 +240,9 @@ void ListDownloadTab::createSearchItem()
         std::string query;
         if (brls::Swkbd::openForText([&query](std::string text) { query = text; }, "menus/main/search_ports"_i18n, "", 64, "", 0, "menus/common/ok"_i18n, "menus/main/search_ports_hint"_i18n)) {
             if (!query.empty()) {
-                brls::PopupFrame::open("menus/main/search_ports"_i18n + std::string(": ") + query, new ListDownloadTab(contentType::ports, this->nxlinks, query), "", "");
+                brls::AppletFrame* appView = new brls::AppletFrame(true, true);
+                appView->setContentView(new ListDownloadTab(contentType::ports, this->nxlinks, query));
+                brls::PopupFrame::open("menus/main/search_ports"_i18n + std::string(": ") + query, appView, "", "");
             }
         }
         return true;
