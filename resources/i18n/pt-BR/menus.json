@@ -1,10 +1,10 @@
 {
   "about": {
-    "title": "PHX Updater",
-    "copyright": "Criado por Michael Fonseca • Baseado no AIO-Switch-Updater (GPL-3.0)",
-    "disclaimers_title": "Sobre o PHX Updater",
-    "disclaimers": "\u25c6 O PHX Updater é o atualizador oficial para manter seu Nintendo Switch sempre atualizado com Atmosphère, Firmwares, Cheats e a Phantom Store.\n\u25c6 Todos os recursos foram organizados para facilitar a instalação e atualização direta pelo console.",
-    "donate": "\u25c6 Acesse nossa loja: https://nx.phantombr.xyz"
+    "title": "Phantom Ports",
+    "copyright": "Criado por Michael Fonseca • Projeto Phantom",
+    "disclaimers_title": "Sobre o Phantom Ports",
+    "disclaimers": "\u25c6 O Phantom Ports é o aplicativo oficial da Phantom para buscar, baixar e instalar ports de jogos diretamente no seu Nintendo Switch.\n\u25c6 Use o campo de busca na aba Ports para encontrar rapidamente o port desejado e instale com apenas um clique.",
+    "donate": "\u25c6 Acesse nossa loja oficial: https://nx.phantombr.xyz"
   },
   "cheats": {
     "installed": "Códigos de trapaça instalados",
@@ -134,9 +134,11 @@
     "phantom_store": "Phantom Store",
     "phantom_store_text": "\u25c6 Baixe e instale a loja privada Phantom Store diretamente no seu cartão SD.",
     "ports": "Ports",
-    "ports_text": "\u25c6 Baixe e instale ports de jogos diretamente no seu cartão SD.",
+    "ports_text": "\u25c6 Busque, baixe e instale ports de jogos diretamente no seu cartão SD.",
+    "search_ports": "Buscar Port",
+    "search_ports_hint": "Digite o nome do port...",
     "tools": "Ferramentas",
-    "launch_warning": "Por favor, preste atenção nos seguintes pontos antes de usar o aplicativo:\n\n\u25c6 Leia sobre como atualizar manualmente seu Switch primeiro. Isso ajudará você a entender melhor o aplicativo e voc^e saberá o que fazer caso algo dê errado.\n\u25c6 Para evitar qualquer risco de corrupção de dados, é FORTEMENTE desencorajado usar este aplicativo em um cartão SD formatado como exFAT.\n\n\u25c6 As informações mais recentes sobre recursos que foram introduzidos e/ou alterados estão disponíveis no menu Ferramentas→Histórico de alterações.\n\nEsta tela não será exibida novamente.",
+    "launch_warning": "Bem-vindo ao Phantom Ports!\n\n\u25c6 Como funciona: navegue pela aba Ports ou use o botão 'Buscar Port' para encontrar e instalar ports de jogos direto no seu Switch.\n\u25c6 Na aba Phantom Store você também pode baixar e instalar nossa loja oficial.\n\u25c6 Dica importante: para evitar erros de memória na extração, abra o aplicativo em modo Full RAM (segurando R ao abrir qualquer jogo) e use cartão SD formatado em FAT32.\n\u25c6 Acesse nosso site oficial: https://nx.phantombr.xyz\n\nEsta tela não será exibida novamente.",
     "footer_text": "v{} | {:.1f}GB disponíveis",
     "theme_warning": "Parece que você tem um tema personalizado instalado, isso pode fazer com que seu sistema falhe ao inicializar após atualizar seu firmware.\nPor favor, considere excluí-lo antes de fazer a atualização.\n\nDo you wish to proceed regardless?",
     "payloads_label": "\u25c6 Baixar payloads RCM para {}",
@@ -155,7 +157,7 @@
     "inject_payloads": "Injetar payload",
     "getting_payload": "Obtendo payload",
     "update_app": "Atualizar o aplicativo (v{})",
-    "dl_app": "Baixando:\nPHX Updater\n\nDe:\n",
+    "dl_app": "Baixando:\nPhantom Ports\n\nDe:\n",
     "changelog": "Histórico de alterações",
     "clean_up": "Limpar arquivos baixados",
     "hide_tabs": "Ocultar abas",

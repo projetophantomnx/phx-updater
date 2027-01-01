@@ -20,10 +20,10 @@ SOURCES		:=	source
 RESOURCES	:=	resources
 DATA		:=	data
 INCLUDES	:=	include /lib/borealis/library/include/borealis/extern/nlohmann
-APP_TITLE	:=	PHX Updater
+APP_TITLE	:=	Phantom Ports
 APP_AUTHOR	:=	Michael Fonseca
 APP_VERSION :=	1.0.0
-TARGET		:=	phx-updater
+TARGET		:=	phantom-ports
 
 ROMFS				:=	resources
 BOREALIS_PATH		:=	lib/borealis

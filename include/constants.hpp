@@ -1,13 +1,13 @@
 #pragma once
 
 constexpr const char ROOT_PATH[] = "/";
-constexpr const char APP_PATH[] = "/switch/phx-updater/";
-constexpr const char NRO_PATH[] = "/switch/phx-updater/phx-updater.nro";
-constexpr const char NRO_PATH_REGEX[] = ".*(/switch/.*phx-updater.nro).*";
-constexpr const char DOWNLOAD_PATH[] = "/config/phx-updater/";
-constexpr const char CONFIG_PATH[] = "/config/phx-updater/";
-constexpr const char CONFIG_FILE[] = "/config/phx-updater/config.json";
-constexpr const char CONFIG_PATH_UNZIP[] = "config\\phx-updater";
+constexpr const char APP_PATH[] = "/switch/phantom-ports/";
+constexpr const char NRO_PATH[] = "/switch/phantom-ports/phantom-ports.nro";
+constexpr const char NRO_PATH_REGEX[] = ".*(/switch/.*phantom-ports.nro).*";
+constexpr const char DOWNLOAD_PATH[] = "/config/phantom-ports/";
+constexpr const char CONFIG_PATH[] = "/config/phantom-ports/";
+constexpr const char CONFIG_FILE[] = "/config/phantom-ports/config.json";
+constexpr const char CONFIG_PATH_UNZIP[] = "config\\phantom-ports";
 
 constexpr const char RCM_PAYLOAD_PATH[] = "romfs:/aio_rcm.bin";
 constexpr const char MARIKO_PAYLOAD_PATH[] = "/payload.bin";
@@ -15,16 +15,16 @@ constexpr const char MARIKO_PAYLOAD_PATH_TEMP[] = "/payload.bin.aio";
 
 constexpr const char CHANGELOG_URL[] = "https://github.com/projetophantomnx/phx-updater/releases";
 
-constexpr const char APP_URL[] = "https://github.com/projetophantomnx/phx-updater/releases/latest/download/phx-updater.zip";
+constexpr const char APP_URL[] = "https://github.com/projetophantomnx/phx-updater/releases/latest/download/phantom-ports.zip";
 constexpr const char TAGS_INFO[] = "https://api.github.com/repos/projetophantomnx/phx-updater/releases/latest";
-constexpr const char APP_FILENAME[] = "/config/phx-updater/app.zip";
+constexpr const char APP_FILENAME[] = "/config/phantom-ports/app.zip";
 
 constexpr const char NXLINKS_URL[] = "https://raw.githubusercontent.com/projetophantomnx/phx-updater/main/nx-links.json";
 
-constexpr const char CUSTOM_FILENAME[] = "/config/phx-updater/custom.zip";
+constexpr const char CUSTOM_FILENAME[] = "/config/phantom-ports/custom.zip";
 constexpr const char PHANTOM_STORE_URL[] = "https://phantombr.xyz/download";
-constexpr const char PHANTOM_STORE_FILENAME[] = "/config/phx-updater/phantom_store.zip";
-constexpr const char PORTS_FILENAME[] = "/config/phx-updater/ports.zip";
+constexpr const char PHANTOM_STORE_FILENAME[] = "/config/phantom-ports/phantom_store.zip";
+constexpr const char PORTS_FILENAME[] = "/config/phantom-ports/ports.zip";
 constexpr const char HEKATE_IPL_PATH[] = "/bootloader/hekate_ipl.ini";
 
 constexpr const char FIRMWARE_URL[] = "https://raw.githubusercontent.com/HamletDuFromage/nx-links/master/firmwares.json";

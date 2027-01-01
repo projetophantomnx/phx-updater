@@ -1,5 +1,7 @@
 #include "list_download_tab.hpp"
 
+#include <algorithm>
+#include <cctype>
 #include <filesystem>
 #include <fstream>
 #include <string>
@@ -17,9 +19,13 @@
 namespace i18n = brls::i18n;
 using namespace i18n::literals;
 
-ListDownloadTab::ListDownloadTab(const contentType type, const nlohmann::ordered_json& nxlinks) : brls::List(), type(type), nxlinks(nxlinks)
+ListDownloadTab::ListDownloadTab(const contentType type, const nlohmann::ordered_json& nxlinks, const std::string& searchFilter) : brls::List(), type(type), nxlinks(nxlinks), searchFilter(searchFilter)
 {
     this->setDescription();
+
+    if (this->type == contentType::ports && this->searchFilter.empty()) {
+        this->createSearchItem();
+    }
 
     this->createList();
 
@@ -59,6 +65,20 @@ void ListDownloadTab::createList(contentType type)
     }
     else
         links = download::getLinksFromJson(util::getValueFromKey(this->nxlinks, contentTypeNames[(int)type].data()));
+
+    if (!this->searchFilter.empty() && links.size()) {
+        std::string lowerFilter = this->searchFilter;
+        std::transform(lowerFilter.begin(), lowerFilter.end(), lowerFilter.begin(), [](unsigned char c) { return std::tolower(c); });
+        std::vector<std::pair<std::string, std::string>> filtered;
+        for (const auto& link : links) {
+            std::string lowerTitle = link.first;
+            std::transform(lowerTitle.begin(), lowerTitle.end(), lowerTitle.begin(), [](unsigned char c) { return std::tolower(c); });
+            if (lowerTitle.find(lowerFilter) != std::string::npos) {
+                filtered.push_back(link);
+            }
+        }
+        links = filtered;
+    }
 
     if (links.size()) {
         for (const auto& link : links) {
@@ -210,6 +230,22 @@ void ListDownloadTab::createGbatempItem()
         return true;
     });
     this->addView(gbatempItem);
+}
+
+void ListDownloadTab::createSearchItem()
+{
+    brls::ListItem* searchItem = new brls::ListItem("menus/main/search_ports"_i18n);
+    searchItem->setHeight(LISTITEM_HEIGHT);
+    searchItem->getClickEvent()->subscribe([this](brls::View* view) {
+        std::string query;
+        if (brls::Swkbd::openForText([&query](std::string text) { query = text; }, "menus/main/search_ports"_i18n, "", 64, "", 0, "menus/common/ok"_i18n, "menus/main/search_ports_hint"_i18n)) {
+            if (!query.empty()) {
+                brls::PopupFrame::open("menus/main/search_ports"_i18n + std::string(": ") + query, new ListDownloadTab(contentType::ports, this->nxlinks, query), "", "");
+            }
+        }
+        return true;
+    });
+    this->addView(searchItem);
 }
 
 void ListDownloadTab::createGfxItem()

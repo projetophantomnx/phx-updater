@@ -35,6 +35,14 @@ int main(int argc, char* argv[])
         theme->sidebarColor = nvgRGB(18, 24, 40);
         theme->dialogColor = nvgRGB(18, 24, 40);
 
+        // High-contrast crisp white & light-blue text (works in both Switch Light & Dark mode)
+        theme->textColor = nvgRGB(255, 255, 255);
+        theme->descriptionColor = nvgRGB(190, 215, 245);
+        theme->notificationTextColor = nvgRGB(255, 255, 255);
+        theme->buttonPrimaryEnabledTextColor = nvgRGB(255, 255, 255);
+        theme->buttonBorderedTextColor = nvgRGB(0, 195, 255);
+        theme->dialogButtonColor = nvgRGB(0, 195, 255);
+
         theme->highlightColor1 = nvgRGB(0, 174, 255);
         theme->highlightColor2 = nvgRGB(37, 99, 235);
         theme->highlightBackgroundColor = nvgRGB(22, 34, 58);

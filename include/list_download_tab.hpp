@@ -12,9 +12,11 @@ private:
     nlohmann::ordered_json nxlinks;
     std::string currentCheatsVer = "";
     std::string newCheatsVer = "";
+    std::string searchFilter = "";
     contentType type;
     void createList();
     void createList(contentType type);
+    void createSearchItem();
     void createCheatSlipItem();
     void createGbatempItem();
     void createGfxItem();
@@ -23,5 +25,5 @@ private:
     void displayNotFound();
 
 public:
-    ListDownloadTab(const contentType type, const nlohmann::ordered_json& nxlinks = nlohmann::ordered_json::object());
+    ListDownloadTab(const contentType type, const nlohmann::ordered_json& nxlinks = nlohmann::ordered_json::object(), const std::string& searchFilter = "");
 };

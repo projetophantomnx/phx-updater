@@ -1,10 +1,10 @@
 {
   "about": {
-    "title": "PHX Updater",
-    "copyright": "Created by Michael Fonseca • Based on AIO-Switch-Updater (GPL-3.0)",
-    "disclaimers_title": "About PHX Updater",
-    "disclaimers": "\u25c6 PHX Updater is the official updater to keep your Nintendo Switch up to date with Atmosphère, Firmwares, Cheats, and Phantom Store.\n\u25c6 Everything is organized for quick and easy installation directly from your console.",
-    "donate": "\u25c6 Visit our store: https://nx.phantombr.xyz"
+    "title": "Phantom Ports",
+    "copyright": "Created by Michael Fonseca • Phantom Project",
+    "disclaimers_title": "About Phantom Ports",
+    "disclaimers": "\u25c6 Phantom Ports is the official Phantom app to search, download, and install game ports directly on your Nintendo Switch.\n\u25c6 Use the search bar in the Ports tab to quickly find any port and install it with one click.",
+    "donate": "\u25c6 Visit our official store: https://nx.phantombr.xyz"
   },
   "cheats": {
     "installed": "Installed cheats",
@@ -135,9 +135,11 @@
     "phantom_store": "Phantom Store",
     "phantom_store_text": "\u25c6 Download and install the private Phantom Store directly to your SD card.",
     "ports": "Ports",
-    "ports_text": "\u25c6 Download and install game ports directly to your SD card.",
+    "ports_text": "\u25c6 Search, download, and install game ports directly to your SD card.",
+    "search_ports": "Search Port",
+    "search_ports_hint": "Type the port name...",
     "tools": "Tools",
-    "launch_warning": "Please pay attention to the following points before using the app:\n\n\u25c6 Read up on how to manually update your Switch first. This will help you understand the app better and you'll know what to do in case something goes wrong.\n\u25c6 In order to avoid any risk of data corruption, using this app on an exFAT SD card is STRONGLY discouraged.\n\n\u25c6 The latest information about features that have been introduced and/or changed is available in the  Tools→Changelog menu.\n\nThis screen won't show again.",
+    "launch_warning": "Welcome to Phantom Ports!\n\n\u25c6 How it works: browse the Ports tab or use 'Search Port' to find and install game ports directly on your Switch.\n\u25c6 In the Phantom Store tab you can also download and install our official store.\n\u25c6 Important tip: to avoid memory errors during extraction, launch in Full RAM mode (hold R while opening any game) and use a FAT32 SD card.\n\u25c6 Visit our official website: https://nx.phantombr.xyz\n\nThis screen won't show again.",
     "footer_text": "v{} | {:.1f}GB available",
     "theme_warning": "It seems like you have a custom theme installed, this may cause your system to fail to boot after upgrading your firmware.\nPlease consider deleting it before upgrading.\n\nDo you wish to proceed regardless?",
     "payloads_label": "\u25c6 Download RCM payloads to {}",
